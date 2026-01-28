@@ -1,0 +1,181 @@
+====================================================================================================
+BITCOIN MARKET SENTIMENT vs TRADER PERFORMANCE ANALYSIS
+Institutional-Grade Quantitative Research Report
+====================================================================================================
+
+Generated: 2026-01-28 16:43:10
+
+
+====================================================================================================
+EXECUTIVE SUMMARY
+====================================================================================================
+
+Analysis Period: 2023-05-01 00:00:00 to 2025-05-01 00:00:00
+Total Trading Days: 475
+Total Trades Analyzed: 210,150
+Unique Traders: 32
+Total Trading Volume: $1,191,095,034.85
+Total PnL: $10,254,374.44
+
+
+Sentiment Distribution:
+  Fear: 781 days (29.5%)
+  Greed: 633 days (23.9%)
+  Extreme Fear: 508 days (19.2%)
+  Neutral: 396 days (15.0%)
+  Extreme Greed: 326 days (12.3%)
+
+
+====================================================================================================
+KEY STATISTICAL FINDINGS
+====================================================================================================
+
+Correlation Analysis:
+  sentiment_value_vs_total_pnl:
+    Pearson r = -0.0869 (p = 0.0584)
+    Strength: Weak
+  sentiment_value_vs_avg_pnl:
+    Pearson r = 0.0323 (p = 0.4819)
+    Strength: Weak
+  sentiment_value_vs_win_rate:
+    Pearson r = 0.1314 (p = 0.0041)
+    Strength: Weak
+  sentiment_value_vs_total_volume:
+    Pearson r = -0.2715 (p = 0.0000)
+    Strength: Weak
+  sentiment_numeric_vs_total_pnl:
+    Pearson r = -0.1007 (p = 0.0282)
+    Strength: Weak
+
+
+Sentiment Regime Performance:
+
+  Fear Regime:
+    Total PnL: $4,096,251.76
+    Average Daily PnL: $40,556.95
+    Win Rate: 0.35%
+    Sharpe Ratio: 0.4118
+
+  Neutral Regime:
+    Total PnL: $1,292,932.84
+    Average Daily PnL: $19,297.51
+    Win Rate: 0.33%
+    Sharpe Ratio: 0.5079
+
+  Greed Regime:
+    Total PnL: $4,865,189.84
+    Average Daily PnL: $15,847.52
+    Win Rate: 0.39%
+    Sharpe Ratio: 0.2378
+
+
+====================================================================================================
+RISK & PERFORMANCE METRICS
+====================================================================================================
+
+Sharpe Ratio: 0.9799
+Sortino Ratio: 1.9442
+Calmar Ratio: 24.4723
+Max Drawdown: $-419,019.80
+Profit Factor: 4.48
+
+Win Rate: 83.20%
+Average Win: $152.74
+Average Loss: $168.89
+Win/Loss Ratio: 0.90
+
+
+====================================================================================================
+MACHINE LEARNING PREDICTIONS
+====================================================================================================
+
+Best Model: Gradient Boosting
+Test R�: 0.5856
+Test RMSE: $76,156.93
+Test MAE: $41,412.79
+
+
+All Models Performance:
+  Linear Regression: R� = -0.5339, RMSE = $146,527.37
+  Ridge: R� = -0.5242, RMSE = $146,061.75
+  Lasso: R� = -0.5338, RMSE = $146,523.18
+  ElasticNet: R� = -0.2554, RMSE = $132,559.52
+  Random Forest: R� = 0.4901, RMSE = $84,480.24
+  Gradient Boosting: R� = 0.5856, RMSE = $76,156.93
+  XGBoost: R� = 0.4485, RMSE = $87,857.79
+  LightGBM: R� = 0.5018, RMSE = $83,503.55
+  CatBoost: R� = 0.4990, RMSE = $83,744.53
+
+
+====================================================================================================
+STRATEGY BACKTESTING RESULTS
+====================================================================================================
+
+Initial Capital: $10,000.00
+
+Strategy Performance Ranking:
+
+1. buy_hold
+   Total Return: 102543.74%
+   Final Value: $10,264,374.44
+   Sharpe Ratio: 1.82
+   Max Drawdown: -107.77%
+   Total Trades: 0
+
+6. regime
+   Total Return: 42162.73%
+   Final Value: $4,226,272.88
+   Sharpe Ratio: -0.70
+   Max Drawdown: -345.35%
+   Total Trades: 36
+
+5. threshold_20_80
+   Total Return: 699.17%
+   Final Value: $79,916.56
+   Sharpe Ratio: -0.87
+   Max Drawdown: -5938.37%
+   Total Trades: 36
+
+2. contrarian
+   Total Return: -9167.39%
+   Final Value: $-906,739.03
+   Sharpe Ratio: 0.25
+   Max Drawdown: -42033.95%
+   Total Trades: 73
+
+4. threshold_25_75
+   Total Return: -13565.08%
+   Final Value: $-1,346,507.75
+   Sharpe Ratio: 0.43
+   Max Drawdown: -17863.25%
+   Total Trades: 66
+
+3. momentum
+   Total Return: -17376.63%
+   Final Value: $-1,727,662.56
+   Sharpe Ratio: 1.12
+   Max Drawdown: -607.39%
+   Total Trades: 557
+
+
+====================================================================================================
+STRATEGIC RECOMMENDATIONS
+====================================================================================================
+
+1. OPTIMAL STRATEGY: buy_hold
+   - Delivers 102543.74% return
+   - Risk-adjusted performance (Sharpe): 1.82
+
+2. BEST SENTIMENT REGIME: Greed Regime
+   - Total PnL: $4,865,189.84
+   - Consider overweighting positions in this regime
+
+3. RISK MANAGEMENT:
+   - Current Max Drawdown: -4.04%
+   - Recommended Position Sizing (Kelly): 64.62%
+   - Value at Risk (95%): -2.7705
+
+
+====================================================================================================
+END OF REPORT
+====================================================================================================

@@ -1,0 +1,275 @@
+{
+  "correlation": {
+    "sentiment_value_vs_total_pnl": {
+      "pearson_r": -0.08692341866520271,
+      "pearson_p": 0.05835189925709851,
+      "pearson_significant": false,
+      "spearman_r": 0.028134940072885393,
+      "spearman_p": 0.5407413605776114,
+      "spearman_significant": false,
+      "strength": "Weak"
+    },
+    "sentiment_value_vs_avg_pnl": {
+      "pearson_r": 0.03234189904541672,
+      "pearson_p": 0.4819297869816889,
+      "pearson_significant": false,
+      "spearman_r": 0.08611406368296422,
+      "spearman_p": 0.06074425499421691,
+      "spearman_significant": false,
+      "strength": "Weak"
+    },
+    "sentiment_value_vs_win_rate": {
+      "pearson_r": 0.1314397103159699,
+      "pearson_p": 0.00411025730058114,
+      "pearson_significant": true,
+      "spearman_r": 0.17104022571202918,
+      "spearman_p": 0.00017999920861364925,
+      "spearman_significant": true,
+      "strength": "Weak"
+    },
+    "sentiment_value_vs_total_volume": {
+      "pearson_r": -0.2715243830376843,
+      "pearson_p": 1.793076758636389e-09,
+      "pearson_significant": true,
+      "spearman_r": -0.0755296623554162,
+      "spearman_p": 0.10014670396521672,
+      "spearman_significant": false,
+      "strength": "Weak"
+    },
+    "sentiment_numeric_vs_total_pnl": {
+      "pearson_r": -0.1007009283616661,
+      "pearson_p": 0.028197741164290697,
+      "pearson_significant": true,
+      "spearman_r": 0.010086063729012504,
+      "spearman_p": 0.8264575965811204,
+      "spearman_significant": false,
+      "strength": "Weak"
+    },
+    "sentiment_numeric_vs_avg_pnl": {
+      "pearson_r": 0.03198034017919307,
+      "pearson_p": 0.486844254931009,
+      "pearson_significant": false,
+      "spearman_r": 0.0666952115903594,
+      "spearman_p": 0.14667547631240122,
+      "spearman_significant": false,
+      "strength": "Weak"
+    },
+    "sentiment_numeric_vs_win_rate": {
+      "pearson_r": 0.13456793258970884,
+      "pearson_p": 0.0032981639521166345,
+      "pearson_significant": true,
+      "spearman_r": 0.13921892745212516,
+      "spearman_p": 0.0023576737307182977,
+      "spearman_significant": true,
+      "strength": "Weak"
+    },
+    "sentiment_numeric_vs_total_volume": {
+      "pearson_r": -0.28104476138225964,
+      "pearson_p": 4.512045781982526e-10,
+      "pearson_significant": true,
+      "spearman_r": -0.08189062066296411,
+      "spearman_p": 0.07457686595835565,
+      "spearman_significant": false,
+      "strength": "Weak"
+    }
+  },
+  "anova": {
+    "anova": {
+      "f_statistic": 2.9617133877758297,
+      "p_value": 0.019519261047534077,
+      "significant": true,
+      "interpretation": "Significant differences exist"
+    },
+    "kruskal_wallis": {
+      "h_statistic": 21.6230017353581,
+      "p_value": 0.00023819350675084112,
+      "significant": true
+    }
+  },
+  "regression": {
+    "simple_regression": {
+      "r_squared": 0.007555680712446167,
+      "adj_r_squared": 0.005457489762578205,
+      "f_statistic": 3.6010453256990593,
+      "f_pvalue": 0.058351899257097925,
+      "coefficients": [
+        41920.70043129739,
+        -337.3369984938266
+      ],
+      "p_values": [
+        0.00020757947867388376,
+        0.05835189925709855
+      ],
+      "summary": "                            OLS Regression Results                            \n==============================================================================\nDep. Variable:                      y   R-squared:                       0.008\nModel:                            OLS   Adj. R-squared:                  0.005\nMethod:                 Least Squares   F-statistic:                     3.601\nDate:                Wed, 28 Jan 2026   Prob (F-statistic):             0.0584\nTime:                        16:33:10   Log-Likelihood:                -5985.6\nNo. Observations:                 475   AIC:                         1.198e+04\nDf Residuals:                     473   BIC:                         1.198e+04\nDf Model:                           1                                         \nCovariance Type:            nonrobust                                         \n==============================================================================\n                 coef    std err          t      P>|t|      [0.025      0.975]\n------------------------------------------------------------------------------\nconst       4.192e+04   1.12e+04      3.739      0.000    1.99e+04     6.4e+04\nx1          -337.3370    177.766     -1.898      0.058    -686.647      11.973\n==============================================================================\nOmnibus:                      424.678   Durbin-Watson:                   1.381\nProb(Omnibus):                  0.000   Jarque-Bera (JB):            15388.239\nSkew:                           3.712   Prob(JB):                         0.00\nKurtosis:                      29.877   Cond. No.                         214.\n==============================================================================\n\nNotes:\n[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+    },
+    "multiple_regression": {
+      "features": [
+        "sentiment_value",
+        "total_volume",
+        "num_traders",
+        "buy_ratio"
+      ],
+      "r_squared": 0.201931820176681,
+      "adj_r_squared": 0.1951397505611634,
+      "f_statistic": 29.730528632294092,
+      "f_pvalue": 4.620918436632835e-22,
+      "coefficients": {
+        "const": -12865.010748009658,
+        "sentiment_value": 174.16839838939737,
+        "total_volume": 0.0009128873083021362,
+        "num_traders": 5891.311160160079,
+        "buy_ratio": -13816.747055688928
+      },
+      "p_values": {
+        "const": 0.33838452162073196,
+        "sentiment_value": 0.3031086611317906,
+        "total_volume": 0.14060798036355474,
+        "num_traders": 8.653905782375494e-13,
+        "buy_ratio": 0.20072540887766052
+      },
+      "summary": "                            OLS Regression Results                            \n==============================================================================\nDep. Variable:                      y   R-squared:                       0.202\nModel:                            OLS   Adj. R-squared:                  0.195\nMethod:                 Least Squares   F-statistic:                     29.73\nDate:                Wed, 28 Jan 2026   Prob (F-statistic):           4.62e-22\nTime:                        16:33:11   Log-Likelihood:                -5933.9\nNo. Observations:                 475   AIC:                         1.188e+04\nDf Residuals:                     470   BIC:                         1.190e+04\nDf Model:                           4                                         \nCovariance Type:            nonrobust                                         \n==============================================================================\n                 coef    std err          t      P>|t|      [0.025      0.975]\n------------------------------------------------------------------------------\nconst      -1.287e+04   1.34e+04     -0.958      0.338   -3.92e+04    1.35e+04\nx1           174.1684    168.945      1.031      0.303    -157.812     506.149\nx2             0.0009      0.001      1.476      0.141      -0.000       0.002\nx3          5891.3112    801.168      7.353      0.000    4316.998    7465.625\nx4         -1.382e+04   1.08e+04     -1.281      0.201    -3.5e+04    7373.108\n==============================================================================\nOmnibus:                      325.838   Durbin-Watson:                   1.612\nProb(Omnibus):                  0.000   Jarque-Bera (JB):            22284.645\nSkew:                           2.211   Prob(JB):                         0.00\nKurtosis:                      36.263   Cond. No.                     3.43e+07\n==============================================================================\n\nNotes:\n[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.\n[2] The condition number is large, 3.43e+07. This might indicate that there are\nstrong multicollinearity or other numerical problems."
+    },
+    "heteroscedasticity_test": {
+      "lm_statistic": 51.91611743426693,
+      "lm_pvalue": 1.4363059287165895e-10,
+      "f_statistic": 14.418284529140877,
+      "f_pvalue": 4.106662563685404e-11,
+      "homoscedastic": false
+    },
+    "autocorrelation_test": {
+      "durbin_watson": 1.612480837112276,
+      "interpretation": "No autocorrelation"
+    }
+  },
+  "regime_analysis": {
+    "Fear Regime": {
+      "days": 101,
+      "total_pnl": 4096251.757148001,
+      "avg_daily_pnl": 40556.94809057427,
+      "pnl_std": 98492.8667867579,
+      "win_rate": 0.3462012031082024,
+      "avg_volume": 5918889.495346534,
+      "sharpe_ratio": 0.4117754860195321
+    },
+    "Neutral Regime": {
+      "days": 67,
+      "total_pnl": 1292932.8380600004,
+      "avg_daily_pnl": 19297.50504567165,
+      "pnl_std": 37996.30730353392,
+      "win_rate": 0.33462150268800933,
+      "avg_volume": 2690170.4328358215,
+      "sharpe_ratio": 0.5078784338570935
+    },
+    "Greed Regime": {
+      "days": 307,
+      "total_pnl": 4865189.84278,
+      "avg_daily_pnl": 15847.523917850162,
+      "pnl_std": 66644.5699012858,
+      "win_rate": 0.3850259780203982,
+      "avg_volume": 1345425.983127036,
+      "sharpe_ratio": 0.23779167517058897
+    },
+    "fear_vs_greed": {
+      "t_statistic": 2.8439608992893284,
+      "t_pvalue": 0.004680929712451602,
+      "u_statistic": 17592.0,
+      "u_pvalue": 0.04211659264180293,
+      "significant_difference": true,
+      "fear_mean": 40556.94809057427,
+      "greed_mean": 15847.523917850162,
+      "difference": -24709.424172724106
+    }
+  },
+  "time_series": {
+    "autocorrelation": {
+      "acf": [
+        1.0,
+        0.3186000233346851,
+        0.24600254582246744,
+        0.23001388311879536,
+        0.17987676161711116,
+        0.25236560584440626,
+        0.12291160459457466,
+        0.18206507506389732,
+        0.18698812068309992,
+        0.18468199264710947,
+        0.26302601354875926,
+        0.0798875443725627,
+        0.14570995912593593,
+        0.06016526181373958,
+        0.0442820566413604,
+        0.11987813665949595,
+        0.06451231084556908,
+        0.14993811082010142,
+        0.11611840045822272,
+        0.09962630223463441,
+        0.024812789062089623
+      ],
+      "pacf": [
+        1.0,
+        0.3192721752826485,
+        0.1615784591061034,
+        0.13006667565121488,
+        0.05985458482746912,
+        0.1593656548741763,
+        -0.03694935266956388,
+        0.0910281884724837,
+        0.06789274433148841,
+        0.07263955368569779,
+        0.14046894933364895,
+        -0.10143248181397499,
+        0.03919462973075597,
+        -0.08405921932423871,
+        -0.03551727346833961,
+        0.042780827466333785,
+        0.013254875439419491,
+        0.07449652203110693,
+        0.02927888410547546,
+        0.005214470842800192,
+        -0.11543352400603422
+      ]
+    },
+    "stationarity": {
+      "adf_statistic": -4.037152197652415,
+      "p_value": 0.0012279905871987085,
+      "is_stationary": true,
+      "critical_values": {
+        "1%": -3.444583778100581,
+        "5%": -2.8678163032301995,
+        "10%": -2.570113030490433
+      }
+    }
+  },
+  "trader_segments": {
+    "Extreme Fear": {
+      "profitable_trades": 20108,
+      "unprofitable_trades": 1207,
+      "profitable_avg_size": 5388.639244081957,
+      "unprofitable_avg_size": 5077.951126760562
+    },
+    "Fear": {
+      "profitable_trades": 57747,
+      "unprofitable_trades": 3840,
+      "profitable_avg_size": 8057.970878660363,
+      "unprofitable_avg_size": 4687.591085937501
+    },
+    "Neutral": {
+      "profitable_trades": 35923,
+      "unprofitable_trades": 1574,
+      "profitable_avg_size": 4824.502159897559,
+      "unprofitable_avg_size": 4403.321416772554
+    },
+    "Greed": {
+      "profitable_trades": 47736,
+      "unprofitable_trades": 2286,
+      "profitable_avg_size": 5761.486351181497,
+      "unprofitable_avg_size": 5927.921627296588
+    },
+    "Extreme Greed": {
+      "profitable_trades": 39485,
+      "unprofitable_trades": 244,
+      "profitable_avg_size": 3131.5376259338987,
+      "unprofitable_avg_size": 3342.099836065573
+    }
+  }
+}
